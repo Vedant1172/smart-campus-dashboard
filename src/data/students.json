@@ -1,0 +1,252 @@
+[
+  {
+    "id": "MCA2601",
+    "name": "Aarav Kulkarni",
+    "class": "FYMCA-A",
+    "attendance": 92,
+    "marks": { "DSA": 88, "DBMS": 85, "WebTech": 91, "LinearAlgebra": 84 },
+    "assignmentsCompleted": 10,
+    "totalAssignments": 10,
+    "status": "Active"
+  },
+  {
+    "id": "MCA2602",
+    "name": "Sneha Deshmukh",
+    "class": "FYMCA-A",
+    "attendance": 68,
+    "marks": { "DSA": 62, "DBMS": 58, "WebTech": 65, "LinearAlgebra": 55 },
+    "assignmentsCompleted": 7,
+    "totalAssignments": 10,
+    "status": "Active"
+  },
+  {
+    "id": "MCA2603",
+    "name": "Rohan Patil",
+    "class": "FYMCA-B",
+    "attendance": 85,
+    "marks": { "DSA": 36, "DBMS": 42, "WebTech": 38, "LinearAlgebra": 34 },
+    "assignmentsCompleted": 6,
+    "totalAssignments": 10,
+    "status": "Active"
+  },
+  {
+    "id": "MCA2604",
+    "name": "Ananya Joshi",
+    "class": "FYMCA-A",
+    "attendance": 96,
+    "marks": { "DSA": 94, "DBMS": 92, "WebTech": 95, "LinearAlgebra": 90 },
+    "assignmentsCompleted": 10,
+    "totalAssignments": 10,
+    "status": "Active"
+  },
+  {
+    "id": "MCA2605",
+    "name": "Siddharth Nair",
+    "class": "FYMCA-C",
+    "attendance": 79,
+    "marks": { "DSA": 74, "DBMS": 71, "WebTech": 78, "LinearAlgebra": 69 },
+    "assignmentsCompleted": 8,
+    "totalAssignments": 10,
+    "status": "Active"
+  },
+  {
+    "id": "MCA2606",
+    "name": "Priya Sharma",
+    "class": "FYMCA-B",
+    "attendance": 62,
+    "marks": { "DSA": 35, "DBMS": 39, "WebTech": 41, "LinearAlgebra": 32 },
+    "assignmentsCompleted": 4,
+    "totalAssignments": 10,
+    "status": "Probation"
+  },
+  {
+    "id": "MCA2607",
+    "name": "Aditya Sawant",
+    "class": "FYMCA-D",
+    "attendance": 88,
+    "marks": { "DSA": 81, "DBMS": 79, "WebTech": 86, "LinearAlgebra": 77 },
+    "assignmentsCompleted": 9,
+    "totalAssignments": 10,
+    "status": "Active"
+  },
+  {
+    "id": "MCA2608",
+    "name": "Meera Iyer",
+    "class": "FYMCA-C",
+    "attendance": 91,
+    "marks": { "DSA": 89, "DBMS": 87, "WebTech": 90, "LinearAlgebra": 85 },
+    "assignmentsCompleted": 10,
+    "totalAssignments": 10,
+    "status": "Active"
+  },
+  {
+    "id": "MCA2609",
+    "name": "Omkar Jadhav",
+    "class": "FYMCA-D",
+    "attendance": 71,
+    "marks": { "DSA": 67, "DBMS": 64, "WebTech": 70, "LinearAlgebra": 61 },
+    "assignmentsCompleted": 7,
+    "totalAssignments": 10,
+    "status": "Active"
+  },
+  {
+    "id": "MCA2610",
+    "name": "Kavya Menon",
+    "class": "FYMCA-A",
+    "attendance": 84,
+    "marks": { "DSA": 76, "DBMS": 80, "WebTech": 82, "LinearAlgebra": 74 },
+    "assignmentsCompleted": 9,
+    "totalAssignments": 10,
+    "status": "Active"
+  },
+  {
+    "id": "MCA2611",
+    "name": "Harshvardhan Rane",
+    "class": "FYMCA-B",
+    "attendance": 77,
+    "marks": { "DSA": 68, "DBMS": 72, "WebTech": 75, "LinearAlgebra": 66 },
+    "assignmentsCompleted": 8,
+    "totalAssignments": 10,
+    "status": "Active"
+  },
+  {
+    "id": "MCA2612",
+    "name": "Tanvi Gokhale",
+    "class": "FYMCA-D",
+    "attendance": 94,
+    "marks": { "DSA": 91, "DBMS": 89, "WebTech": 93, "LinearAlgebra": 88 },
+    "assignmentsCompleted": 10,
+    "totalAssignments": 10,
+    "status": "Active"
+  },
+  {
+    "id": "MCA2613",
+    "name": "Nikhil Shinde",
+    "class": "FYMCA-C",
+    "attendance": 58,
+    "marks": { "DSA": 45, "DBMS": 48, "WebTech": 52, "LinearAlgebra": 40 },
+    "assignmentsCompleted": 5,
+    "totalAssignments": 10,
+    "status": "Probation"
+  },
+  {
+    "id": "MCA2614",
+    "name": "Pooja Chavan",
+    "class": "FYMCA-A",
+    "attendance": 82,
+    "marks": { "DSA": 73, "DBMS": 76, "WebTech": 79, "LinearAlgebra": 71 },
+    "assignmentsCompleted": 9,
+    "totalAssignments": 10,
+    "status": "Active"
+  },
+  {
+    "id": "MCA2615",
+    "name": "Vikramaditya Rao",
+    "class": "FYMCA-B",
+    "attendance": 89,
+    "marks": { "DSA": 84, "DBMS": 82, "WebTech": 87, "LinearAlgebra": 80 },
+    "assignmentsCompleted": 9,
+    "totalAssignments": 10,
+    "status": "Active"
+  },
+  {
+    "id": "MCA2616",
+    "name": "Riya Parab",
+    "class": "FYMCA-D",
+    "attendance": 86,
+    "marks": { "DSA": 38, "DBMS": 35, "WebTech": 41, "LinearAlgebra": 33 },
+    "assignmentsCompleted": 6,
+    "totalAssignments": 10,
+    "status": "Active"
+  },
+  {
+    "id": "MCA2617",
+    "name": "Kunal Bhosale",
+    "class": "FYMCA-C",
+    "attendance": 81,
+    "marks": { "DSA": 70, "DBMS": 68, "WebTech": 74, "LinearAlgebra": 65 },
+    "assignmentsCompleted": 8,
+    "totalAssignments": 10,
+    "status": "Active"
+  },
+  {
+    "id": "MCA2618",
+    "name": "Ishita Verma",
+    "class": "FYMCA-A",
+    "attendance": 90,
+    "marks": { "DSA": 85, "DBMS": 83, "WebTech": 88, "LinearAlgebra": 81 },
+    "assignmentsCompleted": 10,
+    "totalAssignments": 10,
+    "status": "Active"
+  },
+  {
+    "id": "MCA2619",
+    "name": "Prathamesh Kadam",
+    "class": "FYMCA-D",
+    "attendance": 73,
+    "marks": { "DSA": 59, "DBMS": 61, "WebTech": 64, "LinearAlgebra": 57 },
+    "assignmentsCompleted": 7,
+    "totalAssignments": 10,
+    "status": "Active"
+  },
+  {
+    "id": "MCA2620",
+    "name": "Shruti Kulkarni",
+    "class": "FYMCA-B",
+    "attendance": 95,
+    "marks": { "DSA": 92, "DBMS": 90, "WebTech": 94, "LinearAlgebra": 89 },
+    "assignmentsCompleted": 10,
+    "totalAssignments": 10,
+    "status": "Active"
+  },
+  {
+    "id": "MCA2621",
+    "name": "Yashwant Gaikwad",
+    "class": "FYMCA-C",
+    "attendance": 76,
+    "marks": { "DSA": 64, "DBMS": 66, "WebTech": 69, "LinearAlgebra": 62 },
+    "assignmentsCompleted": 8,
+    "totalAssignments": 10,
+    "status": "Active"
+  },
+  {
+    "id": "MCA2622",
+    "name": "Nandini Patwardhan",
+    "class": "FYMCA-D",
+    "attendance": 87,
+    "marks": { "DSA": 79, "DBMS": 81, "WebTech": 84, "LinearAlgebra": 76 },
+    "assignmentsCompleted": 9,
+    "totalAssignments": 10,
+    "status": "Active"
+  },
+  {
+    "id": "MCA2623",
+    "name": "Saurabh More",
+    "class": "FYMCA-A",
+    "attendance": 65,
+    "marks": { "DSA": 37, "DBMS": 34, "WebTech": 39, "LinearAlgebra": 31 },
+    "assignmentsCompleted": 5,
+    "totalAssignments": 10,
+    "status": "Probation"
+  },
+  {
+    "id": "MCA2624",
+    "name": "Divya Shetty",
+    "class": "FYMCA-B",
+    "attendance": 83,
+    "marks": { "DSA": 75, "DBMS": 78, "WebTech": 80, "LinearAlgebra": 73 },
+    "assignmentsCompleted": 9,
+    "totalAssignments": 10,
+    "status": "Active"
+  },
+  {
+    "id": "MCA2625",
+    "name": "Tejaswi Mahajan",
+    "class": "FYMCA-C",
+    "attendance": 88,
+    "marks": { "DSA": 82, "DBMS": 80, "WebTech": 85, "LinearAlgebra": 78 },
+    "assignmentsCompleted": 9,
+    "totalAssignments": 10,
+    "status": "Active"
+  }
+]
